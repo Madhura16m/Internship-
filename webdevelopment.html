@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Web Development - Nexora Technologies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="course-page">
+
+<header>
+  <h1>Nexora Technologies</h1>
+</header>
+
+<section class="course-details">
+  <h2>Web Development</h2>
+
+  <img src="assets\service-card.jpg" alt="Web Development">
+
+  <ul class="course-points">
+    <li>HTML, CSS, JavaScript fundamentals</li>
+    <li>Responsive website design</li>
+    <li>Frontend frameworks basics</li>
+    <li>Real-world projects</li>
+    <li>Deployment & hosting</li>
+  </ul>
+
+  <div class="course-buttons">
+    <button class="apply-btn" onclick="openModal()">Apply Now</button>
+    <a href="services.html" class="back-btn">← Back to Services</a>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="applyModal" class="modal">
+  <div class="modal-content">
+    <h3>Apply for Web Development</h3>
+
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email Address" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea placeholder="Your Message"></textarea>
+
+    <button class="submit-btn" onclick="submitForm()">Submit</button>
+    <button class="close-btn" onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<script>
+function openModal() {
+  document.getElementById("applyModal").style.display = "block";
+}
+
+function closeModal() {
+  document.getElementById("applyModal").style.display = "none";
+}
+
+function submitForm() {
+  alert("Application submitted successfully!");
+  closeModal();
+}
+</script>
+
+</body>
+</html>
